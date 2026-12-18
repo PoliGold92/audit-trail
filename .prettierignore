@@ -1,0 +1,6 @@
+dist
+coverage
+reports
+pnpm-lock.yaml
+*.sbom.json
+site/dist

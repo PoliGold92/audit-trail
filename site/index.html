@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@poligold/audit-trail: tamper-evident audit logs for NIS2</title>
+    <meta
+      name="description"
+      content="Hash-chained, signed audit logs that detect edits, deletions and truncation. Zero dependencies, browser and Node."
+    />
+    <meta name="theme-color" content="#0b0b1a" />
+    <meta property="og:title" content="@poligold/audit-trail" />
+    <meta property="og:description" content="Tamper-evident audit logs for NIS2." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        try {
+          var forced = new URLSearchParams(location.search).get('theme');
+          var saved =
+            forced === 'light' || forced === 'dark' ? forced : localStorage.getItem('theme');
+          var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.dataset.theme = saved || (dark ? 'dark' : 'light');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="app"></div>
+    <noscript>
+      <p class="noscript">
+        This page needs JavaScript for the live playground. The documentation is in the
+        <a href="https://github.com/PoliGold92/audit-trail#readme">README</a>.
+      </p>
+    </noscript>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
